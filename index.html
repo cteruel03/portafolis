@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Configuración básica -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Información SEO -->
+    <meta name="author" content="Cristina Teruel" />
+    <meta name="description" content="Portafolis" />
+    <meta name="keywords" content="HTML, CSS, Bootstrap, JavaScript, DAM, web, software" />
+
+    <!-- Título -->
+    <title>Portafolis | Software Developer</title>
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="imatges/pato.png" type="image/x-icon">
+
+    <!-- Estilos internos -->
+    <style>
+        .columna {
+            background-color: rgba(99, 104, 203, 0.851);
+            color: white;
+            font-size: 30px;
+            border: 2px solid rgb(65, 52, 118);
+        }
+
+        i {
+            font-size: 100px;
+            color: rgb(23, 156, 5);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-md navbar-light bg-light">
+
+        <div class="container-fluid">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                <img src="imatges/pato.png" alt="icona" width="50" />
+            </a>
+
+            <!-- Botón menú móvil -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarTogglerDemo03">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Opciones del menú -->
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                <ul class="navbar-nav d-flex justify-content-center align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#sobremi">About me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Web design</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero align-items-stretch">
+
+        <div>
+            <img class="hero-imatge-developer" src="imatges/fundy.jpg" alt="foto personal" />
+            <h1>Helloooo</h1>
+            <h2>Estudiant de 1r de DAM</h2>
+        </div>
+
+        <div class="hero-inferior">
+            <img class="img-fluid" src="imatges/ordefox.png"
+                alt="imatge ordinador i llenguatges" height="150px">
+            <img class="img-fluid" src="imatges/susto.jpg"
+                alt="imatge ordinador i llenguatges" height="150px">
+                <img class="img-fluid" src="imatges/acceso.png"
+                alt="imatge ordinador i llenguatges" height="150px">
+                <img class="img-fluid" src="imatges/a.png"
+                alt="imatge ordinador i llenguatges" height="150px">
+                <img class="img-fluid" src="imatges/internet.png"
+                alt="imatge ordinador i llenguatges" height="150px">
+                 <img class="img-fluid" src="imatges/bellota.png"
+                alt="imatge ordinador i llenguatges" height="150px">
+                 <img class="img-fluid" src="imatges/foto.jpg"
+                alt="imatge ordinador i llenguatges" height="150px">
+                 <img class="img-fluid" src="imatges/pregunta.jpg"
+                alt="imatge ordinador i llenguatges" height="150px">
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ME ================= -->
+    <section id="sobremi" class="about-me dark-section">
+        <p>
+            Soc una estudiant de 1r de Dam, ja he completat SMIX, tinc la titulació del grau mig i 383 hores de practiques fetes
+        </p>
+
+        <p>
+            Tinc molta creativitat i sempre m'agrada donar aquestes idees en els meus projectes, posar alguna referença que m'agradi quant son projectes personals, fer pagines web es una de les coses que més gaudeixo encara que tinc diversos coneixements dins de l'area 
+        </p>
+    </section>
+
+    <br><br>
+
+    <!-- ================= BOTÓN DESCARGAR CV ================= -->
+    <div class="text-center">
+        <a href="document.pdf" download class="btn btn-primary btn-lg btn-responive">
+            📄 Download CV
+        </a>
+    </div>
+
+    <!-- ================= EXPERIENCIA ================= -->
+    <section class="experiencia white-section">
+
+        <div class="row">
+
+            <!-- WEB -->
+            <div class="columna col-12 col-md-4">
+                <p class="experiencia-title">Desenvolupament web</p>
+
+              
+              <p>Tinc coneixements en diversos aspectes del desenvolupament web, tinc coneixement amb eines como Wordpress o per altre banda en se fer servir HTML, CSS i puc aprendre a fer servir altres programes </p>
+                <i class="bi bi-filetype-html"></i>
+                <h4><span class="badge bg-secondary">HTML</span></h4>
+                <h4><span class="badge bg-secondary">CSS</span></h4>
+                <h4><span class="badge bg-secondary">JavaScript</span></h4>
+                <h4><span class="badge bg-secondary">Bootstrap</span></h4>
+                 
+            </div>
+
+            <!-- JAVA -->
+            <div class="columna col-12 col-md-4">
+                <p class="experiencia-title">Java</p>
+               <p>Tinc petits coneixements sobre java, encara estem aprenent de moment puc arribar a crear petits programes que interactuin amb l'usuari, fer jocs petits i simples com poden ser el penjat o el tres en raya, tinc coneixements fins a certa part dels metodes i l'aprenentatge continua </p>
+                <i class="bi bi-javascript"></i>
+
+                <h4><span class="badge bg-secondary">Eclipse</span></h4>
+                <h4><span class="badge bg-secondary">JavaDec</span></h4>
+                <h4><span class="badge bg-secondary">JDK</span></h4>
+            </div>
+
+            <!-- OS -->
+            <div class="columna col-12 col-md-4">
+                <p class="experiencia-title">O.S.</p>
+              <p>Tinc coneixements bastants elevats sobre sistemes operatius, controlo tant linux com windows i aprenc bastant ràpid a com fer servir altres, diferenciar entre sistema operatiu lliure i no lliure, control en diverses comandes </p>
+                <i class="bi bi-cpu"></i>
+
+                <h4><span class="badge bg-secondary">Linux</span></h4>
+                <h4><span class="badge bg-secondary">Windows</span></h4>
+                <h4><span class="badge bg-secondary">Server</span></h4>
+                <h4><span class="badge bg-secondary">Bash</span></h4>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= PROYECTOS WEB ================= -->
+    <!--section web dessign-->
+    <section class="projectes white-section d-flex flex-column">
+      <h2 class="section-title black-text">Web Design</h2>
+      <h3 class="section-description">Projectes web de DAM </h3>
+      <!--galeria de projectes-->
+      <div class="container text-center projectes-container">
+        <div class="row">
+ 	    <!--projecte 1-->
+          <div class="projecte col-12 col-md-6 col-lg-4">
+               <img src="imatges/pro1.png" alt="projecte 1"/>
+              <div class="overlay">
+                <p>Botiga de Regals</p>
+                <div class="icones-contenidor">
+                  <a href="https://botigaregals.netlify.app/botiga.html" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-laptop"></i>
+                  </a>
+                </div>
+             </div>
+          </div>
+          <!--projecte 2-->
+          <div class="projecte col-12 col-md-6 col-lg-4">
+               <img src="imatges/pro2.png" alt="projecte 2"/>
+              <div class="overlay">
+                <p>Caixa musical</p>
+                <div class="icones-contenidor">
+                  <a href="https://effervescent-melba-106b92.netlify.app" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-laptop"></i>
+                  </a>
+                </div>
+             </div>
+          </div>
+          <!--projecte 3-->
+          <div class="projecte col-12 col-md-6 col-lg-4">
+               <img src="imatges/pro3.png" alt="projecte 3"/>
+              <div class="overlay">
+                <p>Leonardo Da Vinci</p>
+                <div class="icones-contenidor">
+                  <a href="https://pintors.netlify.app" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-laptop"></i>
+                  </a>
+                </div>
+             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= VIDEO PROYECTOS ================= -->
+    <section id="projectes-video" class="projectes white-section d-flex flex-column">
+
+        <h2 class="section-title black-text">Aplication Development</h2>
+        <h3 class="section-description">Some aplications developed in the DAM cycle</h3>
+
+        <div class="container text-center projectes-container">
+            <div class="row">
+
+                <div class="projecte col-12 col-md-6 col-lg-4">
+                    <div class="video">
+                        <iframe src="https://www.youtube.com/embed/9_9e7hlwisI"></iframe>
+                    </div>
+
+                    <h2>El meu projecte 1</h2>
+                    <p>Explicacio</p>
+                </div>
+                 <div class="projecte col-12 col-md-6 col-lg-4">
+                    <div class="video">
+                        <iframe src="https://www.youtube.com/embed/9_9e7hlwisI"></iframe>
+                    </div>
+
+                    <h2>El meu projecte 2</h2>
+                    <p>Explicacio</p>
+                </div>
+                 <div class="projecte col-12 col-md-6 col-lg-4">
+                    <div class="video">
+                        <iframe src="https://www.youtube.com/embed/9_9e7hlwisI"></iframe>
+                    </div>
+
+                    <h2>El meu projecte 3</h2>
+                    <p>Explicacio</p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="dark-section d-flex flex-column align-items-center justify-content-center">
+
+        <img class="footer-logo" src="imatges/pato.png" alt="logo" />
+
+        <p class="footer-text text-center">Contact'm</p>
+
+        <!-- Redes -->
+        <div class="social-icons d-flex flex-wrap justify-content-center">
+
+            <a href="cris.2007tr@gmail.com"><i class="bi bi-envelope"></i></a>
+            <a href="www.linkedin.com/in/cristina-teruel-reina-101114338"><i class="bi bi-linkedin"></i></a>
+            
+            <a href="https://github.com/dashboard"><i class="bi bi-github"></i></a>
+
+        </div>
+
+        <div class="drets">Creat per Cristina (2025) &#169;</div>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
